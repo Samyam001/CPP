@@ -131,7 +131,8 @@ public:
 class Decision
 {
 private:
-    const User &userData;  // user reads 
+    const User &userData; // user reads
+    
     string get_Fesability_Status(double emi) const
     {
         double ratio = emi / userData.get_Income();
@@ -183,13 +184,16 @@ private:
     }
 
 public:
-    Decision(const User &u) : userData(u) {}
-
+    Decision(const User &u) : userData(u) {} 
+    //                       userdata member variable
+    // constructor // recives data from user at the creation   also autoexe
+                                                                                      // userData is a const reference
     void displayReport(const EMI &loan) const
     {
-        printReport(loan.calculate_EMI());   //send info of the calculate emi
-    }                                        // sends to the private
-
+        printReport(loan.calculate_EMI());                            
+    //        
+    // send info of the calculate emi                                                                                                                                                                  // sends to the private
+    }                                                                 
 };
 
 int main()
